@@ -1,0 +1,8 @@
+{
+  "expo": {
+    "name": "Jammu Vibes",
+    "slug": "jammu-vibes",
+    "version": "1.0.0",
+    "android": { "package": "com.jammuvibes.app" }
+  }
+}
